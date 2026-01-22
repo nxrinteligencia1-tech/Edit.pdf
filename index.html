@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>edtid.pdf</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>edtid.pdf</h1>
+
+  <input type="file" id="pdfInput" accept="application/pdf">
+
+  <div id="viewer"></div>
+
+  <div class="actions">
+    <button id="copyBtn">Copiar Texto</button>
+    <button id="docBtn">Baixar em DOC</button>
+  </div>
+
+  <textarea id="pdfText" placeholder="Texto do PDF"></textarea>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
